@@ -2,7 +2,7 @@
 
 Welcome to my GitHub profile!
 
-**Portfolio:** [README IDE](https://bill-mageni-readme.vercel.app) · [Agent trace](https://bill-mageni-trace.vercel.app)
+**Portfolio:** [Bill Mageni Website](https://bill-mageni-readme.vercel.app)
 
 ---
 
